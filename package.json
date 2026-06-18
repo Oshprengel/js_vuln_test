@@ -16,6 +16,7 @@
     "mongoose": "4.2.4",
     "lodash": "4.17.4",
     "extend": "3.0.0",
-    "fsevents": "1.2.10"
+    "fsevents": "1.2.10",
+    "serialize-javascript": "2.1.1"
   }
 }
